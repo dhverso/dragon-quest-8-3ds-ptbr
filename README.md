@@ -117,15 +117,16 @@ europeia troca `000400000018F100` por `000400000018F200`.
   pasta `user/load/mods/` do emulador) e copie para lá a pasta `000400000018F100`. O caminho final
   fica `load/mods/000400000018F100/romfs/...`. Feche e abra o jogo.
 - **🎮 3DS com Luma3DS:** copie a pasta `000400000018F100` para `SD:/luma/titles/` (o caminho final
-  fica `SD:/luma/titles/000400000018F100/romfs/...`). Ligue o console segurando **SELECT** e ative
+  fica `SD:/luma/titles/000400000018F100/romfs/...`, com o arquivo `code.ips` ao lado de `romfs`). Ligue o console segurando **SELECT** e ative
   **"Enable game patching"** no menu do Luma.
 - **Para atualizar** a partir de qualquer versão anterior, apague a pasta
   `000400000018F100` antiga e copie a nova. **Para voltar ao inglês**, só apague a pasta.
 
 ### 💿 ROM traduzida (zip xdelta) e port de PC
 
-1. Tenha a sua ROM decifrada: americana com **MD5 `ce8c695dced3e2c09b181a7bfd8da80d`** ou europeia com
-   **MD5 `f06028d66a28f15e65076a79776bd201`** (confira com `md5sum` ou `Get-FileHash -Algorithm MD5`).
+1. Tenha a sua ROM `.3ds` **original e decifrada**, americana (USA) ou europeia (EUR). A americana pode ser a completa, de 4 GB,
+   ou a cortada (sem o espaço vazio do fim). A europeia foi testada com a cópia cortada (3.250.520.064 bytes); se o patch recusar a sua, use o zip **Mod**. ROM modificada (com músicas ou modelos trocados) não serve para o patch: nela, use o zip **Mod**.
+   Arquivo `.cia` também não serve, e o patch nunca vai sobre uma ROM já traduzida.
 2. Aplique o patch da região (`USA.xdelta` ou `EUR.xdelta`). No Windows, com o Delta Patcher ou o xdelta UI; no Linux:
    `xdelta3 -d -s "Dragon Quest VIII - Journey of the Cursed King (E).3ds" EUR.xdelta DQ8_PTBR_EUR.3ds`
 3. **Port de PC (DragonQuest8Recomp-3DS):** renomeie a ROM nova para **`.cci`** e deixe-a numa pasta **sem espaços nem
@@ -145,8 +146,9 @@ Saves do jogo em inglês funcionam normalmente.
 |---|---|
 | O jogo aparece em francês, espanhol, alemão ou italiano | O idioma do sistema não está em English (veja **⚠️ Primeiro** na Instalação). |
 | Continua tudo em inglês (pasta) | A pasta não está no lugar certo: o caminho tem de terminar em `000400000018F100/romfs/`. No 3DS, confira se o "game patching" do Luma está ligado. |
+| No 3DS, menus em português e moradores em inglês | Falta o arquivo `code.ips` na pasta `000400000018F100` (EUR: `000400000018F200`), ao lado de `romfs`, ou o "game patching" do Luma está desligado. Ele vem no zip Mod mais novo. |
 | O jogo não é o americano nem o europeu | Só as versões **USA** (ID `000400000018F100`) e **EUR** (ID `000400000018F200`) são suportadas; use a pasta ou o patch da sua região. |
-| O xdelta dá erro | A ROM não é a original decifrada da região do patch: confira o MD5 na Instalação. |
+| O xdelta dá erro ("target window checksum mismatch") | A ROM não é a original decifrada da região do patch, já está traduzida ou é modificada. A americana de MD5 `ce8c695dced3e2c09b181a7bfd8da80d`, que versões antigas pediam, é modificada. Nesses casos, use o zip **Mod**. |
 | Port de PC não acha o jogo | Renomeie a ROM para `.cci` e deixe-a numa pasta sem espaços nem parênteses. |
 | Textos misturados depois de atualizar | Você carregou um *save state* feito com a versão anterior, ou copiou a pasta nova por cima da antiga. Apague a pasta, copie de novo e continue pelo save normal. |
 | Travamento | Abra uma issue informando onde aconteceu. |
