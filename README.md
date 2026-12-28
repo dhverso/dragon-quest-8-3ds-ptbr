@@ -1,4 +1,4 @@
-![Dragon Quest VIII: Journey of the Cursed King — Tradução PT-BR](imagens/banner.png)
+![Dragon Quest VIII: Journey of the Cursed King — Tradução PT-BR](imagens/banner_v2.png)
 
 # 🐉 Dragon Quest VIII: Journey of the Cursed King (3DS) — Tradução PT-BR
 
