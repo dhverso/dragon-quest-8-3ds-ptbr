@@ -12,7 +12,7 @@ Tradução de fã do **Dragon Quest VIII: Journey of the Cursed King** (Nintendo
 **Tradução completa para o português do Brasil**, com menus, história, diálogos, magias, itens,
 monstros, lugares e imagens com texto em português.
 
-*Feita por fãs, para fãs. Gratuita, sem fins lucrativos e sem nenhuma ligação com a Square Enix (veja o aviso legal no
+*Feita por fãs, para fãs. Sem fins lucrativos e sem nenhuma ligação com a Square Enix (veja o aviso legal no
 fim desta página).*
 
 > ✅ O jogo inteiro está traduzido. Se achar algum problema, abra uma [issue](../../issues).
@@ -61,7 +61,7 @@ Como instalar: veja **💾 Instalação** abaixo.
 - **Magias:** *Frizz/Frizzle/Kafrizzle → Fogo/Superfogo/Gigafogo · Bang/Boom/Kaboom → Explosão/Superexplosão/Megaexplosão*.
   Os nomes seguem o padrão dos outros Dragon Quest em português: base, Super, Mega e Giga mostram a força da magia
   só pelo nome (o prefixo "Ka-" do inglês não faz sentido em português).
-- **Habilidades:** *Penny Pincher → Pão-Duro · Hip Drop → Rebolada · Golden Oldies → Velha Guarda*
+- **Habilidades:** *Penny Pincher → Pão-Duro · Hip Drop → Bundada · Golden Oldies → Velha Guarda*
 - **Monstros:** traduzidos, com graça (*Lips → Beiçola · Dracky → Draculino · Troll → Trasgo · Mimic → Mímico*);
   Slime, Golem e Orc ficam, porque já são palavras do português.
 - **Chefes com nome-trocadilho:** recriados (*Geyzer → Gêiser · Khalamari → Calamarão · Juggerwroth → Colossira*).
@@ -167,7 +167,7 @@ uma frase estranha, abra uma [issue](../../issues), porque toda sugestão ajuda.
 
 ## ⚖️ Aviso legal e uso
 
-- Esta é uma **tradução feita por fãs, para fãs**, **gratuita** e **sem fins lucrativos**.
+- Esta é uma **tradução feita por fãs, para fãs** e **sem fins lucrativos**.
 - **Não temos nenhuma ligação** com a Square Enix ou qualquer outra empresa envolvida no jogo. O projeto não é oficial,
   nem aprovado ou apoiado por elas.
 - *Dragon Quest VIII: Journey of the Cursed King* e todos os nomes, marcas e personagens pertencem aos seus donos
